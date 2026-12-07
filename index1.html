@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicios y soluciones tecnológicas">
+    <title>TechStore | Soluciones tecnológicas</title>
+    <link rel="stylesheet" href="./css/output.css">
+</head>
+<body class="min-h-screen flex flex-col bg-neutral-900 text-neutral-100 font-sans">
+    <!-- ==========================
+         ENCABEZADO
+    =========================== -->
+    <header class="bg-neutral-950 border-b border-neutral-700">
+        <div class="max-w-7xl mx-auto px-6 py-4
+                    flex flex-col md:flex-row
+                    items-center justify-between gap-4">
+            <!-- Logo -->
+            <a href="#inicio" class="flex items-center gap-2">
+                <img src="./imagenes/logo.png" alt="" class="w-9 h-9 object-contain">
+                <span class="text-xl font-bold">
+                    TechStore
+                </span>
+            </a>
+            <!-- Navegación -->
+            <nav aria-label="Menú principal">
+                <ul class="flex flex-wrap justify-center
+                           items-center gap-6 text-sm
+                           text-neutral-400">
+                    <li>
+                        <a href="#inicio" class="hover:text-white transition-colors">
+                            Inicio
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#servicios" class="hover:text-white transition-colors">
+                            Servicios
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#nosotros" class="hover:text-white transition-colors">
+                            Nosotros
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#contacto" class="hover:text-white transition-colors">
+                            Contacto
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <!-- Botón del encabezado -->
+            <a href="#contacto" class="border border-neutral-500 rounded-lg
+                      px-4 py-2 text-sm font-medium
+                      hover:bg-white hover:text-black
+                      transition-colors">
+                Contáctanos
+            </a>
+        </div>
+    </header>
+    <!-- ==========================
+         CONTENIDO PRINCIPAL
+    =========================== -->
+    <main class="flex-1 w-full max-w-7xl mx-auto px-6">
+        <!-- ======================
+             SECCIÓN HERO
+        ======================= -->
+        <section id="inicio" class="py-16 md:py-20 text-center">
+            <h1 class="text-3xl md:text-5xl
+                       font-bold max-w-3xl mx-auto
+                       leading-tight">
+                Soluciones tecnológicas para tu futuro
+            </h1>
+            <p class="mt-5 max-w-2xl mx-auto
+                      text-neutral-400 text-base md:text-lg
+                      leading-relaxed">
+                Encuentra productos y servicios tecnológicos
+                diseñados para mejorar tu productividad.
+            </p>
+            <a href="#servicios" class="inline-block mt-8 px-6 py-3
+                      border border-neutral-500 rounded-lg
+                      font-medium hover:bg-white
+                      hover:text-black transition-colors">
+                Explorar servicios
+            </a>
+        </section>
+        <!-- ======================
+             SECCIÓN SERVICIOS
+        ======================= -->
+        <section id="servicios" class="pb-12">
+            <h2 class="sr-only">
+                Nuestros servicios
+            </h2>
+            <!-- Contenedor de tarjetas -->
+            <div class="grid grid-cols-1 sm:grid-cols-2
+                        lg:grid-cols-3 gap-6">
+                <!-- TARJETA 1 -->
+                <article class="flex flex-col
+                                bg-neutral-900 border
+                                border-neutral-700 rounded-xl
+                                overflow-hidden
+                                hover:border-neutral-400
+                                transition-colors">
+                    <img src="./imagenes/desarrollo.jpg" alt="Computador con código de programación" class="w-full h-48 object-cover
+                                bg-neutral-800">
+                    <div class="flex flex-col flex-1 p-5">
+                        <h3 class="text-xl font-semibold">
+                            Desarrollo web
+                        </h3>
+                        <p class="mt-3 text-sm
+                                  text-neutral-400 leading-relaxed">
+                            Creamos páginas web modernas
+                            y funcionales.
+                        </p>
+                        <a href="#contacto" aria-label="Consultar sobre desarrollo web" class="mt-auto pt-5 text-sm
+                                  font-medium text-neutral-300
+                                  hover:text-white">
+                            Ver más &rarr;
+                        </a>
+                    </div>
+                </article>
+                <!-- TARJETA 2 -->
+                <article class="flex flex-col
+                                bg-neutral-900 border
+                                border-neutral-700 rounded-xl
+                                overflow-hidden
+                                hover:border-neutral-400
+                                transition-colors">
+                    <img src="./imagenes/soporte.jpg" alt="Mantenimiento de un computador" class="w-full h-48 object-cover
+                                bg-neutral-800">
+                    <div class="flex flex-col flex-1 p-5">
+                        <h3 class="text-xl font-semibold">
+                            Soporte técnico
+                        </h3>
+                        <p class="mt-3 text-sm
+                                  text-neutral-400 leading-relaxed">
+                            Solucionamos problemas
+                            de tus equipos.
+                        </p>
+                        <a href="#contacto" aria-label="Consultar sobre soporte técnico" class="mt-auto pt-5 text-sm
+                                  font-medium text-neutral-300
+                                  hover:text-white">
+                            Ver más &rarr;
+                        </a>
+                    </div>
+                </article>
+                <!-- TARJETA 3 -->
+                <article class="flex flex-col
+                                bg-neutral-900 border
+                                border-neutral-700 rounded-xl
+                                overflow-hidden
+                                hover:border-neutral-400
+                                transition-colors">
+                    <img src="./imagenes/consultoria.jpg" alt="Equipo realizando una asesoría" class="w-full h-48 object-cover
+                                bg-neutral-800">
+                    <div class="flex flex-col flex-1 p-5">
+                        <h3 class="text-xl font-semibold">
+                            Consultoría tecnológica
+                        </h3>
+                        <p class="mt-3 text-sm
+                                  text-neutral-400 leading-relaxed">
+                            Te ayudamos a elegir
+                            soluciones tecnológicas.
+                        </p>
+                        <a href="#contacto" aria-label="Consultar sobre consultoría tecnológica" class="mt-auto pt-5 text-sm
+                                  font-medium text-neutral-300
+                                  hover:text-white">
+                            Ver más &rarr;
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <!-- ======================
+             SECCIÓN NOSOTROS
+        ======================= -->
+        <section id="nosotros" class="pb-12">
+            <h2 class="text-2xl md:text-3xl font-bold">
+                Sobre nosotros
+            </h2>
+            <p class="mt-4 max-w-4xl text-neutral-400
+                      leading-relaxed">
+                Somos una empresa dedicada a ofrecer soluciones
+                tecnológicas innovadoras para personas y empresas.
+            </p>
+            <p class="mt-3 max-w-4xl text-neutral-400
+                      leading-relaxed">
+                Nuestro objetivo es brindar servicios de calidad,
+                acompañando a nuestros clientes en cada etapa
+                de su transformación digital.
+            </p>
+        </section>
+    </main>
+    <!-- ==========================
+         PIE DE PÁGINA
+    =========================== -->
+    <footer id="contacto" class="bg-neutral-950 border-t border-neutral-700">
+        <div class="max-w-7xl mx-auto px-6 py-6
+                    flex flex-col md:flex-row
+                    justify-between items-center gap-6
+                    text-neutral-400 text-sm">
+            <!-- Derechos reservados -->
+            <small class="text-sm">
+                &copy; 2026 TechStore
+            </small>
+            <!-- Enlaces legales -->
+            <nav aria-label="Enlaces legales">
+                <ul class="flex flex-wrap
+                           justify-center gap-5">
+                    <li>
+                        <a href="./privacidad.html" class="hover:text-white">
+                            Privacidad
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./terminos.html" class="hover:text-white">
+                            Términos
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:contacto@example.com" class="hover:text-white">
+                            Contacto
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <!-- Redes sociales -->
+            <nav aria-label="Redes sociales">
+                <ul class="flex items-center gap-3">
+                    <li>
+                        <a href="https://www.facebook.com/" aria-label="Facebook" class="w-9 h-9 flex items-center
+                                  justify-center rounded-full
+                                  border border-neutral-500
+                                  hover:bg-white hover:text-black
+                                  transition-colors">
+                            F
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.instagram.com/" aria-label="Instagram" class="w-9 h-9 flex items-center
+                                  justify-center rounded-full
+                                  border border-neutral-500
+                                  hover:bg-white hover:text-black
+                                  transition-colors">
+                            I
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/" aria-label="LinkedIn" class="w-9 h-9 flex items-center
+                                  justify-center rounded-full
+                                  border border-neutral-500
+                                  hover:bg-white hover:text-black
+                                  transition-colors">
+                            in
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore</title>
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CLI -->
+    <link rel="stylesheet" href="./css/output.css">
+</head>
+<body>
+    <!-- ENCABEZADO -->
+    <header class="bg-superficie border-b border-borde">
+        <div class="contenedor flex flex-col md:flex-row items-center justify-between gap-4 py-4">
+            <a href="#inicio" class="flex items-center gap-2">
+                <img src="./imagenes/logo.png" alt="" class="size-9 object-contain">
+                <span class="font-titulos text-xl font-bold">TechStore</span>
+            </a>
+            <nav aria-label="Menú principal">
+                <ul class="flex flex-wrap justify-center gap-6">
+                    <li><a href="#inicio" class="enlace">Inicio</a></li>
+                    <li><a href="#servicios" class="enlace">Servicios</a></li>
+                    <li><a href="#nosotros" class="enlace">Nosotros</a></li>
+                    <li><a href="#contacto" class="enlace">Contacto</a></li>
+                </ul>
+            </nav>
+            <a href="#contacto" class="btn-contorno px-4 py-2 text-sm">Contáctanos</a>
+        </div>
+    </header>
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="flex-1">
+        <!-- HERO -->
+        <section id="inicio">
+            <div class="contenedor flex flex-col items-center gap-6 py-16 md:py-20 text-center">
+                <h1 class="max-w-3xl text-3xl md:text-5xl leading-tight">
+                    Soluciones tecnológicas para tu futuro
+                </h1>
+                <p class="max-w-2xl text-base md:text-lg">
+                    Encuentra productos y servicios tecnológicos diseñados para mejorar tu productividad.
+                </p>
+                <a href="#servicios" class="btn-contorno">Explorar servicios</a>
+            </div>
+        </section>
+        <!-- SERVICIOS -->
+        <section id="servicios">
+            <div class="contenedor pb-12">
+                <h2 class="sr-only">Nuestros servicios</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Tarjeta 1 -->
+                    <article class="tarjeta">
+                        <img src="./imagenes/desarrollo.jpg" alt="Computador con código de programación" class="tarjeta-imagen">
+                        <div class="tarjeta-contenido">
+                            <h3 class="text-xl font-semibold">Desarrollo web</h3>
+                            <p class="text-sm">Creamos páginas web modernas y funcionales.</p>
+                            <a href="#contacto" class="enlace mt-auto pt-2 font-medium" aria-label="Consultar sobre desarrollo web">Ver más &rarr;</a>
+                        </div>
+                    </article>
+                    <!-- Tarjeta 2 -->
+                    <article class="tarjeta">
+                        <img src="./imagenes/soporte.jpg" alt="Mantenimiento de un computador" class="tarjeta-imagen">
+                        <div class="tarjeta-contenido">
+                            <h3 class="text-xl font-semibold">Soporte técnico</h3>
+                            <p class="text-sm">Solucionamos problemas de tus equipos.</p>
+                            <a href="#contacto" class="enlace mt-auto pt-2 font-medium" aria-label="Consultar sobre soporte técnico">Ver más &rarr;</a>
+                        </div>
+                    </article>
+                    <!-- Tarjeta 3 -->
+                    <article class="tarjeta">
+                        <img src="./imagenes/consultoria.jpg" alt="Equipo realizando una asesoría" class="tarjeta-imagen">
+                        <div class="tarjeta-contenido">
+                            <h3 class="text-xl font-semibold">Consultoría tecnológica</h3>
+                            <p class="text-sm">Te ayudamos a elegir soluciones tecnológicas.</p>
+                            <a href="#contacto" class="enlace mt-auto pt-2 font-medium" aria-label="Consultar sobre consultoría">Ver más &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- NOSOTROS -->
+        <section id="nosotros">
+            <div class="contenedor pb-12">
+                <div class="max-w-4xl flex flex-col gap-4">
+                    <h2 class="text-2xl md:text-3xl">Sobre nosotros</h2>
+                    <p>Somos una empresa dedicada a ofrecer soluciones tecnológicas innovadoras para personas y empresas.</p>
+                    <p>Nuestro objetivo es brindar servicios de calidad, acompañando a nuestros clientes en cada etapa de su transformación digital.</p>
+                </div>
+            </div>
+        </section>
+        <!-- LISTAS -->
+        <section id="listas">
+            <div class="contenedor pb-12">
+                <h2 class="text-2xl md:text-3xl mb-3">Conoce nuestros servicios</h2>
+                <p class="mb-6">Descubre nuestros beneficios, procesos y conceptos tecnológicos.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Lista desordenada -->
+                    <article class="tarjeta p-6">
+                        <h3 class="text-xl mb-4">Beneficios</h3>
+                        <ul class="list-disc pl-5 space-y-2 text-secundario">
+                            <li>Atención personalizada</li>
+                            <li>Soporte técnico</li>
+                            <li>Precios competitivos</li>
+                            <li>Garantía de servicio</li>
+                        </ul>
+                    </article>
+                    <!-- Lista ordenada -->
+                    <article class="tarjeta p-6">
+                        <h3 class="text-xl mb-4">Proceso de atención</h3>
+                        <ol class="list-decimal pl-5 space-y-2 text-secundario">
+                            <li>Solicitar servicio</li>
+                            <li>Recibir asesoría</li>
+                            <li>Aprobar propuesta</li>
+                            <li>Recibir solución</li>
+                        </ol>
+                    </article>
+                    <!-- Lista de descripción -->
+                    <article class="tarjeta p-6">
+                        <h3 class="text-xl mb-4">Conceptos</h3>
+                        <dl class="space-y-2">
+                            <dt class="font-semibold">Hardware</dt>
+                            <dd class="text-secundario pl-4">Componentes físicos.</dd>
+        
+                            <dt class="font-semibold">Software</dt>
+                            <dd class="text-secundario pl-4">Programas informáticos.</dd>
+        
+                            <dt class="font-semibold">Hosting</dt>
+                            <dd class="text-secundario pl-4">Alojamiento web.</dd>
+                        </dl>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- FORMULARIO -->
+        <section id="contacto">
+            <div class="contenedor pb-12">
+                <div class="max-w-3xl mx-auto">
+                    <h2 class="text-2xl md:text-3xl text-center mb-3">Contáctanos</h2>
+                    <p class="text-center mb-6">Completa el formulario y cuéntanos cómo podemos ayudarte.</p>
+                    <form action="#" method="post" class="tarjeta p-6 md:p-8 gap-6">
+                        <!-- Datos personales -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="campo">
+                                <label for="nombre" class="campo-label">Nombre completo</label>
+                                <input type="text" id="nombre" name="nombre" class="campo-input" placeholder="Tu nombre"
+                                    autocomplete="name" required>
+                            </div>
+                            <div class="campo">
+                                <label for="correo" class="campo-label">Correo electrónico</label>
+                                <input type="email" id="correo" name="correo" class="campo-input"
+                                    placeholder="correo@ejemplo.com" autocomplete="email" required>
+                            </div>
+                            <div class="campo">
+                                <label for="telefono" class="campo-label">Teléfono</label>
+                                <input type="tel" id="telefono" name="telefono" class="campo-input" placeholder="300 000 0000"
+                                    autocomplete="tel">
+                            </div>
+                            <div class="campo">
+                                <label for="servicio" class="campo-label">Servicio de interés</label>
+                                <select id="servicio" name="servicio" class="campo-input" required>
+                                    <option value="" selected disabled>Selecciona un servicio</option>
+                                    <option value="desarrollo">Desarrollo web</option>
+                                    <option value="soporte">Soporte técnico</option>
+                                    <option value="consultoria">Consultoría tecnológica</option>
+                                </select>
+                            </div>
+                        </div>
+                        <!-- Botones de opción -->
+                        <fieldset class="border-t border-borde pt-4">
+                            <legend class="campo-label pr-3">Tipo de cliente</legend>
+                            <div class="flex flex-wrap gap-6">
+                                <label class="campo-opcion">
+                                    <input type="radio" name="cliente" value="persona" class="campo-control" checked>
+                                    Persona
+                                </label>
+                                <label class="campo-opcion">
+                                    <input type="radio" name="cliente" value="empresa" class="campo-control">
+                                    Empresa
+                                </label>
+                            </div>
+                        </fieldset>
+                        <!-- Casillas de verificación -->
+                        <fieldset class="border-t border-borde pt-4">
+                            <legend class="campo-label pr-3">Preferencias de contacto</legend>
+                            <div class="flex flex-wrap gap-6">
+                                <label class="campo-opcion">
+                                    <input type="checkbox" name="preferencias[]" value="correo" class="campo-control">
+                                    Correo electrónico
+                                </label>
+                                <label class="campo-opcion">
+                                    <input type="checkbox" name="preferencias[]" value="telefono" class="campo-control">
+                                    Teléfono
+                                </label>
+                            </div>
+                        </fieldset>
+                        <!-- Mensaje -->
+                        <div class="campo">
+                            <label for="mensaje" class="campo-label">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" class="campo-input resize-y"
+                                placeholder="Describe lo que necesitas..." required></textarea>
+                        </div>
+                        <!-- Términos y condiciones -->
+                        <label class="campo-opcion">
+                            <input type="checkbox" name="terminos" value="aceptado" class="campo-control" required>
+                            Acepto los términos y condiciones.
+                        </label>
+                        <!-- Botones -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <button type="submit" class="btn-principal">Enviar solicitud</button>
+                            <button type="reset" class="btn-contorno">Limpiar formulario</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- PIE DE PÁGINA -->
+    <footer id="contacto" class="bg-superficie border-t border-borde">
+        <div class="contenedor flex flex-col md:flex-row items-center justify-between gap-6 py-6 text-sm text-secundario">
+            <small>&copy; 2026 TechStore</small>
+            <nav aria-label="Enlaces legales">
+                <ul class="flex flex-wrap justify-center gap-5">
+                    <li><a href="./privacidad.html" class="enlace">Privacidad</a></li>
+                    <li><a href="./terminos.html" class="enlace">Términos</a></li>
+                    <li><a href="mailto:contacto@example.com" class="enlace">Contacto</a></li>
+                </ul>
+            </nav>
+            <nav aria-label="Redes sociales">
+                <ul class="flex items-center gap-3">
+                    <li><a href="https://www.facebook.com/" class="red-social" aria-label="Facebook">F</a></li>
+                    <li><a href="https://www.instagram.com/" class="red-social" aria-label="Instagram">I</a></li>
+                    <li><a href="https://www.linkedin.com/" class="red-social" aria-label="LinkedIn">in</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

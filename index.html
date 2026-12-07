@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tienda de tecnología de práctica">
+    <title>TechStore | Tecnología</title>
+    <link rel="stylesheet" href="./css/estilos.css">
+    <!--<link rel="stylesheet" href="./css/output.css">-->
+</head>
+<body>
+    <header id="inicio" class="encabezado">
+        <h1>TechStore</h1>
+        <p>Tu tienda de <strong>tecnología</strong></p>
+        <nav class="navegacion" aria-label="Navegación principal">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="contenido">
+        <section class="bienvenida">
+            <h2>Bienvenido a TechStore</h2>
+            <p>Descubre tecnología para tu <em>día a día</em>.</p>
+            <a class="boton" href="#productos">Ver productos</a>
+        </section>
+        <section id="productos" class="catalogo">
+            <h2>Nuestros productos</h2>
+            <div class="contenedor-productos">
+                <article class="producto destacado" id="computador">
+                    <h3>Computador portátil</h3>
+                    <figure>
+                        <img src="imagenes/computador.jpg" alt="Computador portátil" width="300" height="200">
+                        <figcaption>Ideal para estudiar y trabajar.</figcaption>
+                    </figure>
+                    <ul><li>16 GB de RAM</li><li>512 GB SSD</li></ul>
+                    <p>Precio: <del>$2.800.000</del> <strong class="precio">$2.500.000</strong></p>
+                    <a href="#contacto">Solicitar información</a>
+                </article>
+                <article class="producto" id="celular">
+                    <h3>Teléfono inteligente</h3>
+                    <figure>
+                        <img src="imagenes/celular.jpg" alt="Teléfono inteligente" width="300" height="200" loading="lazy">
+                        <figcaption>Comunicación y entretenimiento.</figcaption>
+                    </figure>
+                    <ul><li>128 GB de almacenamiento</li><li>8 GB de RAM</li></ul>
+                    <p>Precio: <strong class="precio">$1.200.000</strong></p>
+                    <a href="#contacto">Solicitar información</a>
+                </article>
+                <article class="producto" id="audifonos">
+                    <h3>Audífonos inalámbricos</h3>
+                    <figure>
+                        <img src="imagenes/audifonos.jpg" alt="Audífonos inalámbricos" width="300" height="200" loading="lazy">
+                        <figcaption>Escucha tu música favorita.</figcaption>
+                    </figure>
+                    <ul><li>Bluetooth</li><li>20 horas de batería</li></ul>
+                    <p>Precio: <strong class="precio">$150.000</strong></p>
+                    <a href="#contacto">Solicitar información</a>
+                </article>
+            </div>
+        </section>
+        <section id="inventario">
+            <h2>Inventario</h2>
+            <table class="tabla-productos">
+                <caption>Disponibilidad de productos</caption>
+                <thead><tr><th scope="col">Producto</th><th scope="col">Precio</th><th scope="col">Unidades</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">Computador</th><td>$2.500.000</td><td>5</td></tr>
+                    <tr><th scope="row">Celular</th><td>$1.200.000</td><td>10</td></tr>
+                    <tr><th scope="row">Audífonos</th><td>$150.000</td><td>15</td></tr>
+                </tbody>
+                <tfoot><tr><th scope="row" colspan="2">Total unidades</th><td>30</td></tr></tfoot>
+            </table>
+        </section>
+        <aside class="ofertas">
+            <h2>Ofertas especiales</h2>
+            <p><mark>Descuento de temporada</mark> hasta el <time datetime="2026-12-31">31 de diciembre</time>.</p>
+            <p>Estado: <span class="estado">Disponible</span></p>
+        </aside>
+        <section id="nosotros">
+            <h2>Sobre nosotros</h2>
+            <p>Somos una tienda ficticia dedicada a la tecnología.</p>
+            <h3>Cómo comprar</h3>
+            <ol><li>Selecciona un producto.</li><li>Completa el formulario.</li><li>Espera la confirmación.</li></ol>
+            <dl><dt>Garantía</dt><dd>Cobertura según el producto.</dd><dt>Envíos</dt><dd>Disponibles a nivel nacional.</dd></dl>
+        </section>
+        <section class="preguntas">
+            <h2>Preguntas frecuentes</h2>
+            <details><summary>¿Realizan envíos?</summary><p>Sí, a todo el país.</p></details>
+            <details><summary>¿Tienen garantía?</summary><p>Sí, según las condiciones del producto.</p></details>
+        </section>
+        <section id="contacto">
+            <h2>Contáctanos</h2>
+            <!-- Formulario de práctica: no conectado a un servidor. -->
+            <form class="formulario" action="#contacto" method="get">
+                <fieldset>
+                    <legend>Datos de contacto</legend>
+                    <div class="campo"><label for="nombre">Nombre:</label><input type="text" id="nombre" name="nombre" minlength="3" required></div>
+                    <div class="campo"><label for="correo">Correo:</label><input type="email" id="correo" name="correo" required></div>
+                    <div class="campo"><label for="cantidad">Cantidad:</label><input type="number" id="cantidad" name="cantidad" min="1" max="15" value="1"></div>
+                    <div class="campo"><label for="producto">Producto:</label><select id="producto" name="producto" required><option value="">Selecciona</option><option value="computador">Computador</option><option value="celular">Celular</option><option value="audifonos">Audífonos</option></select></div>
+                    <fieldset><legend>Método de contacto</legend><label><input type="radio" name="medio" value="correo" checked> Correo</label><label><input type="radio" name="medio" value="telefono"> Teléfono</label></fieldset>
+                    <div class="campo"><label for="mensaje">Mensaje:</label><textarea id="mensaje" name="mensaje" rows="5" maxlength="300" required></textarea></div>
+                    <p><label><input type="checkbox" name="acepto" required> Acepto las condiciones de esta prueba.</label></p>
+                    <button class="boton" type="submit">Enviar prueba</button>
+                    <button class="boton secundario" type="reset">Limpiar</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer class="pie-pagina">
+        <address>Medellín, Colombia<br><a href="mailto:ventas@example.com">ventas@example.com</a></address>
+        <p><small>&copy; 2026 TechStore. Proyecto educativo.</small></p>
+        <a href="#inicio">Volver arriba</a>
+    </footer>
+</body>
+</html>
